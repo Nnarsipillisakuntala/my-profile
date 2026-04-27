@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Narsipilli Sakuntala | Professional Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #2563eb;
+      --secondary: #7c3aed;
+      --accent: #0ea5e9;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --shadow: 0 10px 30px rgba(37, 99, 235, 0.12);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: linear-gradient(135deg, #f8fafc 0%, #eef4ff 50%, #fdfcff 100%);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2563eb, #7c3aed);
+      color: white;
+      text-align: center;
+      padding: 90px 20px 70px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      background: rgba(255,255,255,0.12);
+      border-radius: 50%;
+      top: -100px;
+      right: -80px;
+    }
+
+    header::after {
+      content: '';
+      position: absolute;
+      width: 220px;
+      height: 220px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 50%;
+      bottom: -80px;
+      left: -60px;
+    }
+
+    header h1 {
+      font-size: 3.4rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      position: relative;
+      z-index: 1;
+    }
+
+    header h3 {
+      font-size: 1.4rem;
+      font-weight: 400;
+      margin: 15px 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    header p {
+      font-size: 1rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    nav {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      padding: 18px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text);
+      margin: 0 18px;
+      font-weight: 600;
+      transition: 0.3s ease;
+      position: relative;
+    }
+
+    nav a::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      left: 0;
+      bottom: -5px;
+      background: linear-gradient(90deg, var(--primary), var(--secondary));
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    section {
+      width: 88%;
+      max-width: 1100px;
+      margin: 35px auto;
+      background: var(--surface);
+      border-radius: 24px;
+      padding: 40px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(226, 232, 240, 0.8);
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 25px;
+      color: var(--primary);
+      position: relative;
+      padding-bottom: 10px;
+    }
+
+    h2::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 70px;
+      height: 4px;
+      border-radius: 10px;
+      background: linear-gradient(90deg, var(--primary), var(--secondary));
+    }
+
+    ul {
+      padding-left: 25px;
+    }
+
+    li {
+      margin-bottom: 15px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .skills span {
+      background: linear-gradient(135deg, #dbeafe, #ede9fe);
+      color: #1d4ed8;
+      padding: 12px 20px;
+      border-radius: 30px;
+      font-weight: 600;
+      border: 1px solid #dbeafe;
+      transition: all 0.3s ease;
+    }
+
+    .skills span:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.15);
+    }
+
+    .card {
+      background: linear-gradient(135deg, #ffffff, #f8fbff);
+      border-left: 5px solid var(--primary);
+      border-radius: 18px;
+      padding: 25px;
+      margin-top: 20px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3, .card h4 {
+      color: #1e40af;
+      margin-bottom: 12px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      margin-top: 40px;
+      background: linear-gradient(135deg, #1e3a8a, #6d28d9);
+      color: white;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.4rem;
+      }
+
+      header h3 {
+        font-size: 1.1rem;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 8px 10px;
+      }
+
+      section {
+        width: 94%;
+        padding: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>NARSIPILLI SAKUNTALA</h1>
+    <h3>Electronics and Communication Engineering Student</h3>
+    <p>Email: sakunthalanarsipilli@gmail.com</p>
+  </header>
+
+  <nav>
+    <a href="#objective">Objective</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="objective">
+    <h2>Career Objective</h2>
+    <p>
+      To secure a challenging position where I can apply my technical knowledge,
+      enhance my practical skills, and contribute effectively to organizational growth
+      while continuously learning and developing professionally.
+    </p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <ul>
+      <li><strong>B.Tech in Electronics and Communication Engineering</strong><br>Lendi Institute of Engineering and Technology (2023–2027)</li>
+      <li><strong>Intermediate (MPC)</strong></li>
+      <li><strong>Secondary School Certificate (SSC)</strong></li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+      <span>C Programming</span>
+      <span>Python</span>
+      <span>HTML</span>
+      <span>Arduino</span>
+      <span>IoT</span>
+      <span>Embedded Systems</span>
+      <span>Communication</span>
+      <span>Teamwork</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+      <h3>Smart Charger Using Solar Energy</h3>
+      <p>
+        Developed a solar-powered smart charging system that efficiently charges
+        electronic devices using renewable energy, promoting sustainability,
+        energy conservation, and eco-friendly technology solutions.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Interactive Web Applications</h3>
+      <p>
+        Designed and developed dynamic web applications including a digital clock,
+        stopwatch, theme selector, and form validation system using HTML, CSS,
+        and JavaScript.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Information</h2>
+    <p><strong>Email:</strong> sakunthalanarsipilli@gmail.com</p>
+    <p><strong>Location:</strong> Andhra Pradesh, India</p>
+  </section>
+
+  <footer>
+    © 2026 Narsipilli Sakuntala | Professional Portfolio
+  </footer>
+</body>
+</html>
